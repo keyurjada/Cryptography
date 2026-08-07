@@ -1,0 +1,18 @@
+import hashlib
+import sys
+st= input("enter the value  ")
+st=bytes(str,'utf-8')
+result= hashlib.md5(str)
+print("the byte equivalent of hash is :", end="")
+print(result.digest())
+print("\r")
+print("the size of output :",end="")
+print(sys.getsizeof(result.digest()))
+st= input("enter the value  ")
+st=bytes(str,'utf-8')
+result= hashlib.md5(str)
+print("the byte equivalent of hash is :", end="")
+print(result.digest())
+print("\r")
+print("the size of output :",end="")
+print(sys.getsizeof(result.digest()))
